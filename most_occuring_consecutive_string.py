@@ -1,0 +1,1 @@
+def count_of_consecutive_strings(list_of_strings):
